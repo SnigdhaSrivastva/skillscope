@@ -10,14 +10,14 @@ router.
 
 ```mermaid
 flowchart LR
-    U[User turn(s)] --> R{{Hybrid retriever<br/>C++ BM25 + dense}}
-    C[(Skill catalog<br/>102 skills, JSON schemas)] --> R
-    E[Gemini metadata enrichment<br/>examples, keywords, not_for] -.-> C
-    R -->|top-k skills| L[Gemini router<br/>prompt v1 / v2 / v3]
-    L -->|skill + args or abstain| V[JSON Schema validation]
-    V --> M[Metrics<br/>triggering P/R/F1, abstain,<br/>arg validity, latency, tokens]
-    V --> A[LLM auto-rater]
-    A --> K[Calibration vs gold<br/>agreement, Cohen's kappa]
+    U["User turns"] --> R{{"Hybrid retriever<br/>C++ BM25 + dense"}}
+    C[("Skill catalog<br/>102 skills, JSON schemas")] --> R
+    E["Gemini metadata enrichment<br/>examples, keywords, not_for"] -.-> C
+    R -->|top-k skills| L["Gemini router<br/>prompt v1 / v2 / v3"]
+    L -->|skill + args or abstain| V["JSON Schema validation"]
+    V --> M["Metrics<br/>triggering P/R/F1, abstain,<br/>arg validity, latency, tokens"]
+    V --> A["LLM auto-rater"]
+    A --> K["Calibration vs gold<br/>agreement, Cohen's kappa"]
 ```
 
 ## What it does
