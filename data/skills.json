@@ -1,0 +1,1608 @@
+[
+ {
+  "name": "get_weather_forecast",
+  "domain": "weather",
+  "description": "Get the weather forecast for a city on a given day.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string",
+     "description": "City name"
+    },
+    "day": {
+     "type": "string",
+     "description": "Day to forecast"
+    }
+   },
+   "required": [
+    "city"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_air_quality",
+  "domain": "weather",
+  "description": "Get the current air quality index (AQI) and pollution level for a city.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string",
+     "description": "City name"
+    }
+   },
+   "required": [
+    "city"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_sunrise_sunset",
+  "domain": "weather",
+  "description": "Get sunrise and sunset times for a city.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string",
+     "description": "City name"
+    },
+    "day": {
+     "type": "string",
+     "description": "Date"
+    }
+   },
+   "required": [
+    "city"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "create_calendar_event",
+  "domain": "calendar",
+  "description": "Create a calendar event with a title, day and time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "description": "Event title"
+    },
+    "day": {
+     "type": "string",
+     "description": "Day"
+    },
+    "time": {
+     "type": "string",
+     "description": "Start time"
+    }
+   },
+   "required": [
+    "title",
+    "day",
+    "time"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "list_calendar_events",
+  "domain": "calendar",
+  "description": "List the events on the user's calendar for a day.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "day": {
+     "type": "string",
+     "description": "Day"
+    }
+   },
+   "required": [
+    "day"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "find_meeting_time",
+  "domain": "calendar",
+  "description": "Find a free time slot to meet with another person.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "person": {
+     "type": "string",
+     "description": "Person to meet"
+    },
+    "day": {
+     "type": "string",
+     "description": "Preferred day"
+    }
+   },
+   "required": [
+    "person"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "set_alarm",
+  "domain": "clock",
+  "description": "Set an alarm for a specific time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "time": {
+     "type": "string",
+     "description": "Alarm time"
+    }
+   },
+   "required": [
+    "time"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "set_timer",
+  "domain": "clock",
+  "description": "Start a countdown timer for a number of minutes.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "minutes": {
+     "type": "integer",
+     "description": "Timer length in minutes"
+    }
+   },
+   "required": [
+    "minutes"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "set_reminder",
+  "domain": "clock",
+  "description": "Create a reminder with a message at a time or day.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "message": {
+     "type": "string",
+     "description": "What to remind about"
+    },
+    "day": {
+     "type": "string",
+     "description": "Day"
+    },
+    "time": {
+     "type": "string",
+     "description": "Time"
+    }
+   },
+   "required": [
+    "message"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "send_email",
+  "domain": "email",
+  "description": "Send an email to a contact with a subject and body.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "to": {
+     "type": "string",
+     "description": "Recipient"
+    },
+    "subject": {
+     "type": "string",
+     "description": "Subject"
+    },
+    "body": {
+     "type": "string",
+     "description": "Message body"
+    }
+   },
+   "required": [
+    "to",
+    "body"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "search_email",
+  "domain": "email",
+  "description": "Search the user's inbox for emails matching a query or sender.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Search text or sender"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "send_text_message",
+  "domain": "messaging",
+  "description": "Send an SMS text message to a contact.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "to": {
+     "type": "string",
+     "description": "Recipient"
+    },
+    "body": {
+     "type": "string",
+     "description": "Message"
+    }
+   },
+   "required": [
+    "to",
+    "body"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "call_contact",
+  "domain": "messaging",
+  "description": "Start a phone call with a contact.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "to": {
+     "type": "string",
+     "description": "Contact to call"
+    }
+   },
+   "required": [
+    "to"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_directions",
+  "domain": "maps",
+  "description": "Get driving, walking or transit directions to a destination.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "destination": {
+     "type": "string",
+     "description": "Destination"
+    },
+    "mode": {
+     "type": "string",
+     "description": "Travel mode",
+     "enum": [
+      "driving",
+      "walking",
+      "transit"
+     ]
+    }
+   },
+   "required": [
+    "destination"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_travel_time",
+  "domain": "maps",
+  "description": "Estimate how long it takes to travel to a destination right now, including traffic.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "destination": {
+     "type": "string",
+     "description": "Destination"
+    }
+   },
+   "required": [
+    "destination"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "find_restaurants",
+  "domain": "local",
+  "description": "Search for nearby restaurants by cuisine.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "cuisine": {
+     "type": "string",
+     "description": "Type of food"
+    },
+    "city": {
+     "type": "string",
+     "description": "City"
+    }
+   },
+   "required": [
+    "cuisine"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "book_restaurant_table",
+  "domain": "local",
+  "description": "Reserve a table at a restaurant for a party size and time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "restaurant": {
+     "type": "string",
+     "description": "Restaurant or cuisine"
+    },
+    "party_size": {
+     "type": "integer",
+     "description": "Number of people"
+    },
+    "time": {
+     "type": "string",
+     "description": "Reservation time"
+    }
+   },
+   "required": [
+    "restaurant",
+    "party_size",
+    "time"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "search_products",
+  "domain": "shopping",
+  "description": "Search for products to buy, optionally under a maximum price.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Product search text"
+    },
+    "max_price": {
+     "type": "number",
+     "description": "Maximum price in USD"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "track_package",
+  "domain": "shopping",
+  "description": "Track the delivery status of a package by tracking number.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "tracking_number": {
+     "type": "string",
+     "description": "Tracking number"
+    }
+   },
+   "required": [
+    "tracking_number"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "compare_prices",
+  "domain": "shopping",
+  "description": "Compare prices for a product across stores.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Product"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "play_song",
+  "domain": "music",
+  "description": "Play a specific song.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "song": {
+     "type": "string",
+     "description": "Song title"
+    }
+   },
+   "required": [
+    "song"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "play_artist",
+  "domain": "music",
+  "description": "Play music by an artist.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "artist": {
+     "type": "string",
+     "description": "Artist name"
+    }
+   },
+   "required": [
+    "artist"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "identify_song",
+  "domain": "music",
+  "description": "Identify the song currently playing nearby.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_stock_quote",
+  "domain": "finance",
+  "description": "Get the latest stock price for a ticker symbol.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "ticker": {
+     "type": "string",
+     "description": "Ticker symbol"
+    }
+   },
+   "required": [
+    "ticker"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "convert_currency",
+  "domain": "finance",
+  "description": "Convert an amount from one currency to another.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "amount": {
+     "type": "number",
+     "description": "Amount"
+    },
+    "from_currency": {
+     "type": "string",
+     "description": "Source currency"
+    },
+    "to_currency": {
+     "type": "string",
+     "description": "Target currency"
+    }
+   },
+   "required": [
+    "amount",
+    "from_currency",
+    "to_currency"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "split_bill",
+  "domain": "finance",
+  "description": "Split a bill amount evenly between a number of people, with optional tip.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "amount": {
+     "type": "number",
+     "description": "Total bill"
+    },
+    "people": {
+     "type": "integer",
+     "description": "Number of people"
+    }
+   },
+   "required": [
+    "amount",
+    "people"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "translate_text",
+  "domain": "language",
+  "description": "Translate text into a target language.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "text": {
+     "type": "string",
+     "description": "Text to translate"
+    },
+    "target_language": {
+     "type": "string",
+     "description": "Target language"
+    }
+   },
+   "required": [
+    "text",
+    "target_language"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "define_word",
+  "domain": "language",
+  "description": "Look up the dictionary definition of a word.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "word": {
+     "type": "string",
+     "description": "Word"
+    }
+   },
+   "required": [
+    "word"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "set_thermostat",
+  "domain": "smart_home",
+  "description": "Set the thermostat to a target temperature in Fahrenheit.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "temperature": {
+     "type": "number",
+     "description": "Target temperature (F)"
+    }
+   },
+   "required": [
+    "temperature"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "control_lights",
+  "domain": "smart_home",
+  "description": "Turn lights on or off in a room.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "room": {
+     "type": "string",
+     "description": "Room"
+    },
+    "state": {
+     "type": "string",
+     "description": "on or off",
+     "enum": [
+      "on",
+      "off"
+     ]
+    }
+   },
+   "required": [
+    "room",
+    "state"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "lock_door",
+  "domain": "smart_home",
+  "description": "Lock the smart door lock.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "check_flight_status",
+  "domain": "travel",
+  "description": "Check the status of a flight by flight number.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "flight_number": {
+     "type": "string",
+     "description": "Flight number"
+    }
+   },
+   "required": [
+    "flight_number"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "search_hotels",
+  "domain": "travel",
+  "description": "Search hotels in a city for a number of nights.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string",
+     "description": "City"
+    },
+    "nights": {
+     "type": "integer",
+     "description": "Number of nights"
+    }
+   },
+   "required": [
+    "city"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "plan_trip_itinerary",
+  "domain": "travel",
+  "description": "Draft a day-by-day trip itinerary for a destination.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string",
+     "description": "Destination"
+    },
+    "days": {
+     "type": "integer",
+     "description": "Trip length in days"
+    }
+   },
+   "required": [
+    "city",
+    "days"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "create_note",
+  "domain": "productivity",
+  "description": "Save a quick note.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "text": {
+     "type": "string",
+     "description": "Note content"
+    }
+   },
+   "required": [
+    "text"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "add_todo",
+  "domain": "productivity",
+  "description": "Add an item to the user's to-do list.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "item": {
+     "type": "string",
+     "description": "Task"
+    }
+   },
+   "required": [
+    "item"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "search_documents",
+  "domain": "productivity",
+  "description": "Search the user's documents in Drive by title or content.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Search text"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "summarize_document",
+  "domain": "productivity",
+  "description": "Summarize the contents of one of the user's documents.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "Document to summarize"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_news",
+  "domain": "news",
+  "description": "Get the latest news headlines on a topic.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "topic": {
+     "type": "string",
+     "description": "Topic"
+    }
+   },
+   "required": [
+    "topic"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "find_recipe",
+  "domain": "cooking",
+  "description": "Find a recipe for a dish.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "dish": {
+     "type": "string",
+     "description": "Dish name"
+    }
+   },
+   "required": [
+    "dish"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "open_app",
+  "domain": "device",
+  "description": "Open an app on the user's device.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "app": {
+     "type": "string",
+     "description": "App name"
+    }
+   },
+   "required": [
+    "app"
+   ],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "take_screenshot",
+  "domain": "device",
+  "description": "Take a screenshot of the current screen.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  },
+  "core": true
+ },
+ {
+  "name": "get_pollen_count",
+  "domain": "weather",
+  "description": "Get the pollen and allergy forecast for a city.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_weather_alerts",
+  "domain": "weather",
+  "description": "List active severe weather warnings for a region.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_uv_index",
+  "domain": "weather",
+  "description": "Get the UV index for a city.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "delete_calendar_event",
+  "domain": "calendar",
+  "description": "Delete an existing calendar event.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "reschedule_calendar_event",
+  "domain": "calendar",
+  "description": "Move an existing calendar event to a new time.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "share_calendar",
+  "domain": "calendar",
+  "description": "Share the user's calendar with another person.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "list_alarms",
+  "domain": "clock",
+  "description": "List all alarms that are currently set.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "cancel_timer",
+  "domain": "clock",
+  "description": "Cancel a running countdown timer.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "start_stopwatch",
+  "domain": "clock",
+  "description": "Start a stopwatch.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_world_clock",
+  "domain": "clock",
+  "description": "Get the current time in another city.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "draft_email",
+  "domain": "email",
+  "description": "Draft an email reply without sending it.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "archive_email",
+  "domain": "email",
+  "description": "Archive emails matching a query.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "unsubscribe_mailing_list",
+  "domain": "email",
+  "description": "Unsubscribe from a mailing list sender.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "send_group_message",
+  "domain": "messaging",
+  "description": "Send a message to a group chat.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "start_video_call",
+  "domain": "messaging",
+  "description": "Start a video call with a contact.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "read_messages",
+  "domain": "messaging",
+  "description": "Read the user's unread text messages aloud.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "find_parking",
+  "domain": "maps",
+  "description": "Find parking garages near a destination.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "find_gas_station",
+  "domain": "maps",
+  "description": "Find the nearest gas or EV charging station.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "save_place",
+  "domain": "maps",
+  "description": "Save a place to the user's favorites.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "share_location",
+  "domain": "maps",
+  "description": "Share the user's live location with a contact.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "order_food_delivery",
+  "domain": "local",
+  "description": "Order food delivery from a restaurant.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_restaurant_menu",
+  "domain": "local",
+  "description": "Show the menu for a restaurant.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "find_coffee_shop",
+  "domain": "local",
+  "description": "Find coffee shops nearby.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "add_to_cart",
+  "domain": "shopping",
+  "description": "Add a product to the shopping cart.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "checkout_cart",
+  "domain": "shopping",
+  "description": "Purchase the items in the shopping cart.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "return_order",
+  "domain": "shopping",
+  "description": "Start a return for a previous order.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "set_price_alert",
+  "domain": "shopping",
+  "description": "Get notified when a product drops below a price.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "create_playlist",
+  "domain": "music",
+  "description": "Create a new music playlist.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "skip_track",
+  "domain": "music",
+  "description": "Skip to the next song.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_song_lyrics",
+  "domain": "music",
+  "description": "Show lyrics for a song.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "play_podcast",
+  "domain": "music",
+  "description": "Play a podcast episode.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_portfolio_summary",
+  "domain": "finance",
+  "description": "Summarize the user's investment portfolio.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_crypto_price",
+  "domain": "finance",
+  "description": "Get the current price of a cryptocurrency.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "pay_bill",
+  "domain": "finance",
+  "description": "Pay a utility or credit card bill.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "send_money",
+  "domain": "finance",
+  "description": "Send money to a contact.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "detect_language",
+  "domain": "language",
+  "description": "Detect which language a piece of text is written in.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "find_synonyms",
+  "domain": "language",
+  "description": "Find synonyms for a word.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "check_grammar",
+  "domain": "language",
+  "description": "Check text for grammar and spelling mistakes.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "set_fan_speed",
+  "domain": "smart_home",
+  "description": "Set the speed of a smart fan.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "start_robot_vacuum",
+  "domain": "smart_home",
+  "description": "Start the robot vacuum cleaner.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "view_doorbell_camera",
+  "domain": "smart_home",
+  "description": "Show the doorbell camera feed.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "book_flight",
+  "domain": "travel",
+  "description": "Search and book a flight between two cities.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "check_in_flight",
+  "domain": "travel",
+  "description": "Check in for an upcoming flight.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_visa_requirements",
+  "domain": "travel",
+  "description": "Look up visa requirements for a destination country.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "book_rental_car",
+  "domain": "travel",
+  "description": "Reserve a rental car.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "create_spreadsheet",
+  "domain": "productivity",
+  "description": "Create a new spreadsheet.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "share_document",
+  "domain": "productivity",
+  "description": "Share a document with a collaborator.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "complete_todo",
+  "domain": "productivity",
+  "description": "Mark a to-do item as done.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "list_todos",
+  "domain": "productivity",
+  "description": "List the items on the user's to-do list.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_sports_scores",
+  "domain": "news",
+  "description": "Get live sports scores for a team.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_trending_topics",
+  "domain": "news",
+  "description": "Show trending topics right now.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "convert_units",
+  "domain": "cooking",
+  "description": "Convert cooking measurements between units.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "plan_weekly_meals",
+  "domain": "cooking",
+  "description": "Create a weekly meal plan.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "adjust_volume",
+  "domain": "device",
+  "description": "Change the device volume.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "toggle_wifi",
+  "domain": "device",
+  "description": "Turn Wi-Fi on or off.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "check_battery",
+  "domain": "device",
+  "description": "Show the device battery level.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_step_count",
+  "domain": "health",
+  "description": "Get today's step count from the fitness tracker.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "log_water_intake",
+  "domain": "health",
+  "description": "Log glasses of water the user drank.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "start_workout",
+  "domain": "health",
+  "description": "Start tracking a workout session.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ },
+ {
+  "name": "get_sleep_summary",
+  "domain": "health",
+  "description": "Summarize last night's sleep.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": true
+  },
+  "core": false
+ }
+]

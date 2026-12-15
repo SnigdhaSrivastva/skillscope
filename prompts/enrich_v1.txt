@@ -1,0 +1,12 @@
+You are writing retrieval metadata for one skill in an AI assistant's skill catalog. A router will match user requests to skills using this metadata, so it must cover the different ways real people ask for this action, including indirect phrasing that never names the action.
+
+Skill name: {name}
+Skill description: {description}
+Parameters: {params}
+
+Write:
+- "examples": 10 short, varied user requests this skill should handle (casual, indirect, and terse phrasings; vary the details).
+- "keywords": 12 single words or short phrases people use for this intent that are NOT already in the description.
+- "not_for": 3 short requests that sound related but should NOT use this skill.
+
+Reply with JSON only: {{"examples": [...], "keywords": [...], "not_for": [...]}}

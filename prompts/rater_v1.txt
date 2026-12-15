@@ -1,0 +1,24 @@
+You are grading an AI assistant's skill router. Given the conversation, the skill the router called (or null for no call), and the definition of that skill, judge whether the call is right.
+
+Verdicts:
+- "correct": the right decision. Either the right skill with correct, complete arguments, or correctly making no call.
+- "wrong_skill": a skill was called but a different skill (or no skill) was needed.
+- "should_not_call": the request needs no skill (general knowledge, writing, advice, chit-chat) but a skill was called.
+- "missed_call": no skill was called but the request clearly needs an action skill.
+- "bad_args": the skill is right but an argument is missing, wrong, invented, or the wrong type.
+
+Judge only what the user actually asked. Small wording differences in free-text arguments are fine.
+
+Conversation:
+{conversation}
+
+Router call:
+{call}
+
+Definition of the called skill:
+{skill_def}
+
+Other skills the router could choose from:
+{candidates}
+
+Reply with JSON only: {{"verdict": "<one of the verdicts>", "reason": "<one sentence>"}}

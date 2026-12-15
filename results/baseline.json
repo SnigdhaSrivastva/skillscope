@@ -1,0 +1,52 @@
+{
+  "bm25_cpp": {
+    "threshold": 4.204555988311768,
+    "trigger_precision": 0.39285714285714285,
+    "trigger_recall": 0.29464285714285715,
+    "trigger_f1": 0.33673469387755106,
+    "abstain_accuracy": 0.5862068965517241,
+    "n": 253,
+    "n_positive": 224,
+    "n_negative": 29,
+    "arg_schema_valid": 1.0,
+    "arg_exact": 1.0,
+    "end_to_end_accuracy": 0.32806324110671936,
+    "retrieval_latency": {
+      "p50_ms": 0.004828999976780324,
+      "p95_ms": 0.00737820002996159
+    },
+    "outcomes": {
+      "missed_trigger": 68,
+      "correct": 66,
+      "wrong_skill_same_domain": 46,
+      "wrong_skill_cross_domain": 44,
+      "correct_abstain": 17,
+      "false_trigger": 12
+    }
+  },
+  "hybrid": {
+    "threshold": 0.03278688524590164,
+    "trigger_precision": 0.39375,
+    "trigger_recall": 0.28125,
+    "trigger_f1": 0.32812499999999994,
+    "abstain_accuracy": 0.5862068965517241,
+    "n": 253,
+    "n_positive": 224,
+    "n_negative": 29,
+    "arg_schema_valid": 1.0,
+    "arg_exact": 1.0,
+    "end_to_end_accuracy": 0.31620553359683795,
+    "retrieval_latency": {
+      "p50_ms": 0.3250219999699766,
+      "p95_ms": 0.3833665999877667
+    },
+    "outcomes": {
+      "missed_trigger": 76,
+      "correct": 63,
+      "wrong_skill_cross_domain": 44,
+      "wrong_skill_same_domain": 41,
+      "correct_abstain": 17,
+      "false_trigger": 12
+    }
+  }
+}

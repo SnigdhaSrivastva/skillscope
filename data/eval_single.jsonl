@@ -1,0 +1,318 @@
+{"query": "what's the weather in Boston Monday", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Boston", "day": "Monday"}, "template_id": "get_weather_forecast#0", "id": "s0000", "split": "test"}
+{"query": "what's the weather in London tomorrow", "gold_skill": "get_weather_forecast", "gold_args": {"city": "London", "day": "tomorrow"}, "template_id": "get_weather_forecast#0", "id": "s0001", "split": "test"}
+{"query": "what's the weather in Boston tomorrow", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Boston", "day": "tomorrow"}, "template_id": "get_weather_forecast#0", "id": "s0002", "split": "test"}
+{"query": "what's the weather in Austin today", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Austin", "day": "today"}, "template_id": "get_weather_forecast#0", "id": "s0003", "split": "test"}
+{"query": "will I need an umbrella in Boston Monday?", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Boston", "day": "Monday"}, "template_id": "get_weather_forecast#1", "id": "s0004", "split": "test"}
+{"query": "will I need an umbrella in London Saturday?", "gold_skill": "get_weather_forecast", "gold_args": {"city": "London", "day": "Saturday"}, "template_id": "get_weather_forecast#1", "id": "s0005", "split": "test"}
+{"query": "will I need an umbrella in Austin today?", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Austin", "day": "today"}, "template_id": "get_weather_forecast#1", "id": "s0006", "split": "test"}
+{"query": "will I need an umbrella in Austin Saturday?", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Austin", "day": "Saturday"}, "template_id": "get_weather_forecast#1", "id": "s0007", "split": "test"}
+{"query": "how hot is it going to get in Denver this weekend", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Denver", "day": "this weekend"}, "template_id": "get_weather_forecast#2", "id": "s0008", "split": "test"}
+{"query": "how hot is it going to get in Austin today", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Austin", "day": "today"}, "template_id": "get_weather_forecast#2", "id": "s0009", "split": "test"}
+{"query": "how hot is it going to get in London tomorrow", "gold_skill": "get_weather_forecast", "gold_args": {"city": "London", "day": "tomorrow"}, "template_id": "get_weather_forecast#2", "id": "s0010", "split": "test"}
+{"query": "how hot is it going to get in Boston tomorrow", "gold_skill": "get_weather_forecast", "gold_args": {"city": "Boston", "day": "tomorrow"}, "template_id": "get_weather_forecast#2", "id": "s0011", "split": "test"}
+{"query": "what's the AQI in Chicago right now", "gold_skill": "get_air_quality", "gold_args": {"city": "Chicago"}, "template_id": "get_air_quality#0", "id": "s0012", "split": "test"}
+{"query": "what's the AQI in Boston right now", "gold_skill": "get_air_quality", "gold_args": {"city": "Boston"}, "template_id": "get_air_quality#0", "id": "s0013", "split": "test"}
+{"query": "what's the AQI in London right now", "gold_skill": "get_air_quality", "gold_args": {"city": "London"}, "template_id": "get_air_quality#0", "id": "s0014", "split": "test"}
+{"query": "is it safe to go for a run outside in Chicago with the smoke?", "gold_skill": "get_air_quality", "gold_args": {"city": "Chicago"}, "template_id": "get_air_quality#1", "id": "s0015", "split": "dev"}
+{"query": "is it safe to go for a run outside in Denver with the smoke?", "gold_skill": "get_air_quality", "gold_args": {"city": "Denver"}, "template_id": "get_air_quality#1", "id": "s0016", "split": "dev"}
+{"query": "is it safe to go for a run outside in Paris with the smoke?", "gold_skill": "get_air_quality", "gold_args": {"city": "Paris"}, "template_id": "get_air_quality#1", "id": "s0017", "split": "dev"}
+{"query": "when does the sun go down in Austin Monday", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Austin", "day": "Monday"}, "template_id": "get_sunrise_sunset#0", "id": "s0018", "split": "test"}
+{"query": "when does the sun go down in Tokyo Monday", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Tokyo", "day": "Monday"}, "template_id": "get_sunrise_sunset#0", "id": "s0019", "split": "test"}
+{"query": "when does the sun go down in Denver Monday", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Denver", "day": "Monday"}, "template_id": "get_sunrise_sunset#0", "id": "s0020", "split": "test"}
+{"query": "sunrise time in Chicago", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Chicago"}, "template_id": "get_sunrise_sunset#1", "id": "s0021", "split": "test"}
+{"query": "sunrise time in London", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "London"}, "template_id": "get_sunrise_sunset#1", "id": "s0022", "split": "test"}
+{"query": "sunrise time in Austin", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Austin"}, "template_id": "get_sunrise_sunset#1", "id": "s0023", "split": "test"}
+{"query": "sunrise time in Seattle", "gold_skill": "get_sunrise_sunset", "gold_args": {"city": "Seattle"}, "template_id": "get_sunrise_sunset#1", "id": "s0024", "split": "test"}
+{"query": "put lunch with Omar on my calendar Monday at 8:15pm", "gold_skill": "create_calendar_event", "gold_args": {"title": "lunch with Omar", "day": "Monday", "time": "8:15pm"}, "template_id": "create_calendar_event#0", "id": "s0025", "split": "test"}
+{"query": "put lunch with Hannah on my calendar Saturday at 7am", "gold_skill": "create_calendar_event", "gold_args": {"title": "lunch with Hannah", "day": "Saturday", "time": "7am"}, "template_id": "create_calendar_event#0", "id": "s0026", "split": "test"}
+{"query": "put lunch with Marcus on my calendar today at noon", "gold_skill": "create_calendar_event", "gold_args": {"title": "lunch with Marcus", "day": "today", "time": "noon"}, "template_id": "create_calendar_event#0", "id": "s0027", "split": "test"}
+{"query": "put lunch with Elena on my calendar tomorrow at 7am", "gold_skill": "create_calendar_event", "gold_args": {"title": "lunch with Elena", "day": "tomorrow", "time": "7am"}, "template_id": "create_calendar_event#0", "id": "s0028", "split": "test"}
+{"query": "schedule a dentist appointment today at 6:30am", "gold_skill": "create_calendar_event", "gold_args": {"title": "dentist appointment", "day": "today", "time": "6:30am"}, "template_id": "create_calendar_event#1", "id": "s0029", "split": "test"}
+{"query": "schedule a dentist appointment Saturday at 9pm", "gold_skill": "create_calendar_event", "gold_args": {"title": "dentist appointment", "day": "Saturday", "time": "9pm"}, "template_id": "create_calendar_event#1", "id": "s0030", "split": "test"}
+{"query": "schedule a dentist appointment this weekend at 9pm", "gold_skill": "create_calendar_event", "gold_args": {"title": "dentist appointment", "day": "this weekend", "time": "9pm"}, "template_id": "create_calendar_event#1", "id": "s0031", "split": "test"}
+{"query": "block Monday at 6:30am for gym", "gold_skill": "create_calendar_event", "gold_args": {"title": "gym", "day": "Monday", "time": "6:30am"}, "template_id": "create_calendar_event#2", "id": "s0032", "split": "dev"}
+{"query": "block this weekend at 7am for gym", "gold_skill": "create_calendar_event", "gold_args": {"title": "gym", "day": "this weekend", "time": "7am"}, "template_id": "create_calendar_event#2", "id": "s0033", "split": "dev"}
+{"query": "block tomorrow at 9pm for gym", "gold_skill": "create_calendar_event", "gold_args": {"title": "gym", "day": "tomorrow", "time": "9pm"}, "template_id": "create_calendar_event#2", "id": "s0034", "split": "dev"}
+{"query": "block Monday at 7am for gym", "gold_skill": "create_calendar_event", "gold_args": {"title": "gym", "day": "Monday", "time": "7am"}, "template_id": "create_calendar_event#2", "id": "s0035", "split": "dev"}
+{"query": "what's on my calendar Monday", "gold_skill": "list_calendar_events", "gold_args": {"day": "Monday"}, "template_id": "list_calendar_events#0", "id": "s0036", "split": "dev"}
+{"query": "what's on my calendar today", "gold_skill": "list_calendar_events", "gold_args": {"day": "today"}, "template_id": "list_calendar_events#0", "id": "s0037", "split": "dev"}
+{"query": "what's on my calendar Saturday", "gold_skill": "list_calendar_events", "gold_args": {"day": "Saturday"}, "template_id": "list_calendar_events#0", "id": "s0038", "split": "dev"}
+{"query": "what's on my calendar tomorrow", "gold_skill": "list_calendar_events", "gold_args": {"day": "tomorrow"}, "template_id": "list_calendar_events#0", "id": "s0039", "split": "dev"}
+{"query": "am I free today?", "gold_skill": "list_calendar_events", "gold_args": {"day": "today"}, "template_id": "list_calendar_events#1", "id": "s0040", "split": "dev"}
+{"query": "am I free Monday?", "gold_skill": "list_calendar_events", "gold_args": {"day": "Monday"}, "template_id": "list_calendar_events#1", "id": "s0041", "split": "dev"}
+{"query": "am I free this weekend?", "gold_skill": "list_calendar_events", "gold_args": {"day": "this weekend"}, "template_id": "list_calendar_events#1", "id": "s0042", "split": "dev"}
+{"query": "am I free Saturday?", "gold_skill": "list_calendar_events", "gold_args": {"day": "Saturday"}, "template_id": "list_calendar_events#1", "id": "s0043", "split": "dev"}
+{"query": "what meetings do I have Monday", "gold_skill": "list_calendar_events", "gold_args": {"day": "Monday"}, "template_id": "list_calendar_events#2", "id": "s0044", "split": "dev"}
+{"query": "what meetings do I have today", "gold_skill": "list_calendar_events", "gold_args": {"day": "today"}, "template_id": "list_calendar_events#2", "id": "s0045", "split": "dev"}
+{"query": "when can I grab 30 minutes with Grace this weekend", "gold_skill": "find_meeting_time", "gold_args": {"person": "Grace", "day": "this weekend"}, "template_id": "find_meeting_time#0", "id": "s0046", "split": "test"}
+{"query": "when can I grab 30 minutes with Elena today", "gold_skill": "find_meeting_time", "gold_args": {"person": "Elena", "day": "today"}, "template_id": "find_meeting_time#0", "id": "s0047", "split": "test"}
+{"query": "when can I grab 30 minutes with Priya today", "gold_skill": "find_meeting_time", "gold_args": {"person": "Priya", "day": "today"}, "template_id": "find_meeting_time#0", "id": "s0048", "split": "test"}
+{"query": "when can I grab 30 minutes with Dev today", "gold_skill": "find_meeting_time", "gold_args": {"person": "Dev", "day": "today"}, "template_id": "find_meeting_time#0", "id": "s0049", "split": "test"}
+{"query": "find a slot to meet Marcus", "gold_skill": "find_meeting_time", "gold_args": {"person": "Marcus"}, "template_id": "find_meeting_time#1", "id": "s0050", "split": "test"}
+{"query": "find a slot to meet Grace", "gold_skill": "find_meeting_time", "gold_args": {"person": "Grace"}, "template_id": "find_meeting_time#1", "id": "s0051", "split": "test"}
+{"query": "find a slot to meet Hannah", "gold_skill": "find_meeting_time", "gold_args": {"person": "Hannah"}, "template_id": "find_meeting_time#1", "id": "s0052", "split": "test"}
+{"query": "wake me up at 9pm", "gold_skill": "set_alarm", "gold_args": {"time": "9pm"}, "template_id": "set_alarm#0", "id": "s0053", "split": "test"}
+{"query": "wake me up at 6:30am", "gold_skill": "set_alarm", "gold_args": {"time": "6:30am"}, "template_id": "set_alarm#0", "id": "s0054", "split": "test"}
+{"query": "wake me up at 8:15pm", "gold_skill": "set_alarm", "gold_args": {"time": "8:15pm"}, "template_id": "set_alarm#0", "id": "s0055", "split": "test"}
+{"query": "set an alarm for 6:30am", "gold_skill": "set_alarm", "gold_args": {"time": "6:30am"}, "template_id": "set_alarm#1", "id": "s0056", "split": "test"}
+{"query": "set an alarm for noon", "gold_skill": "set_alarm", "gold_args": {"time": "noon"}, "template_id": "set_alarm#1", "id": "s0057", "split": "test"}
+{"query": "set an alarm for 7am", "gold_skill": "set_alarm", "gold_args": {"time": "7am"}, "template_id": "set_alarm#1", "id": "s0058", "split": "test"}
+{"query": "set a timer for 5 minutes", "gold_skill": "set_timer", "gold_args": {"minutes": 5}, "template_id": "set_timer#0", "id": "s0059", "split": "test"}
+{"query": "set a timer for 25 minutes", "gold_skill": "set_timer", "gold_args": {"minutes": 25}, "template_id": "set_timer#0", "id": "s0060", "split": "test"}
+{"query": "set a timer for 10 minutes", "gold_skill": "set_timer", "gold_args": {"minutes": 10}, "template_id": "set_timer#0", "id": "s0061", "split": "test"}
+{"query": "remind me in 25 minutes that the pasta is done", "gold_skill": "set_timer", "gold_args": {"minutes": 25}, "template_id": "set_timer#1", "id": "s0062", "split": "dev"}
+{"query": "remind me in 45 minutes that the pasta is done", "gold_skill": "set_timer", "gold_args": {"minutes": 45}, "template_id": "set_timer#1", "id": "s0063", "split": "dev"}
+{"query": "remind me in 15 minutes that the pasta is done", "gold_skill": "set_timer", "gold_args": {"minutes": 15}, "template_id": "set_timer#1", "id": "s0064", "split": "dev"}
+{"query": "start a 5 minute countdown", "gold_skill": "set_timer", "gold_args": {"minutes": 5}, "template_id": "set_timer#2", "id": "s0065", "split": "test"}
+{"query": "start a 10 minute countdown", "gold_skill": "set_timer", "gold_args": {"minutes": 10}, "template_id": "set_timer#2", "id": "s0066", "split": "test"}
+{"query": "remind me to buy milk and eggs tomorrow", "gold_skill": "set_reminder", "gold_args": {"message": "buy milk and eggs", "day": "tomorrow"}, "template_id": "set_reminder#0", "id": "s0067", "split": "test"}
+{"query": "remind me to renew passport Saturday", "gold_skill": "set_reminder", "gold_args": {"message": "renew passport", "day": "Saturday"}, "template_id": "set_reminder#0", "id": "s0068", "split": "test"}
+{"query": "remind me to call the dentist today", "gold_skill": "set_reminder", "gold_args": {"message": "call the dentist", "day": "today"}, "template_id": "set_reminder#0", "id": "s0069", "split": "test"}
+{"query": "remind me to pick up dry cleaning today", "gold_skill": "set_reminder", "gold_args": {"message": "pick up dry cleaning", "day": "today"}, "template_id": "set_reminder#0", "id": "s0070", "split": "test"}
+{"query": "don't let me forget to renew passport at 6:30am", "gold_skill": "set_reminder", "gold_args": {"message": "renew passport", "time": "6:30am"}, "template_id": "set_reminder#1", "id": "s0071", "split": "dev"}
+{"query": "don't let me forget to buy milk and eggs at 7am", "gold_skill": "set_reminder", "gold_args": {"message": "buy milk and eggs", "time": "7am"}, "template_id": "set_reminder#1", "id": "s0072", "split": "dev"}
+{"query": "don't let me forget to pick up dry cleaning at noon", "gold_skill": "set_reminder", "gold_args": {"message": "pick up dry cleaning", "time": "noon"}, "template_id": "set_reminder#1", "id": "s0073", "split": "dev"}
+{"query": "don't let me forget to call the dentist at 8:15pm", "gold_skill": "set_reminder", "gold_args": {"message": "call the dentist", "time": "8:15pm"}, "template_id": "set_reminder#1", "id": "s0074", "split": "dev"}
+{"query": "email Marcus saying I'll be late to the standup", "gold_skill": "send_email", "gold_args": {"to": "Marcus", "body": "I'll be late to the standup"}, "template_id": "send_email#0", "id": "s0075", "split": "test"}
+{"query": "email Omar saying I'll be late to the standup", "gold_skill": "send_email", "gold_args": {"to": "Omar", "body": "I'll be late to the standup"}, "template_id": "send_email#0", "id": "s0076", "split": "test"}
+{"query": "email Priya saying I'll be late to the standup", "gold_skill": "send_email", "gold_args": {"to": "Priya", "body": "I'll be late to the standup"}, "template_id": "send_email#0", "id": "s0077", "split": "test"}
+{"query": "shoot Marcus a note that the deck is ready", "gold_skill": "send_email", "gold_args": {"to": "Marcus", "body": "the deck is ready"}, "template_id": "send_email#1", "id": "s0078", "split": "test"}
+{"query": "shoot Priya a note that the deck is ready", "gold_skill": "send_email", "gold_args": {"to": "Priya", "body": "the deck is ready"}, "template_id": "send_email#1", "id": "s0079", "split": "test"}
+{"query": "shoot Hannah a note that the deck is ready", "gold_skill": "send_email", "gold_args": {"to": "Hannah", "body": "the deck is ready"}, "template_id": "send_email#1", "id": "s0080", "split": "test"}
+{"query": "shoot Dev a note that the deck is ready", "gold_skill": "send_email", "gold_args": {"to": "Dev", "body": "the deck is ready"}, "template_id": "send_email#1", "id": "s0081", "split": "test"}
+{"query": "find the email from Omar about the offsite", "gold_skill": "search_email", "gold_args": {"query": "Omar offsite"}, "template_id": "search_email#0", "id": "s0082", "split": "test"}
+{"query": "find the email from Grace about the offsite", "gold_skill": "search_email", "gold_args": {"query": "Grace offsite"}, "template_id": "search_email#0", "id": "s0083", "split": "test"}
+{"query": "find the email from Marcus about the offsite", "gold_skill": "search_email", "gold_args": {"query": "Marcus offsite"}, "template_id": "search_email#0", "id": "s0084", "split": "test"}
+{"query": "did Elena ever reply to me?", "gold_skill": "search_email", "gold_args": {"query": "Elena"}, "template_id": "search_email#1", "id": "s0085", "split": "test"}
+{"query": "did Grace ever reply to me?", "gold_skill": "search_email", "gold_args": {"query": "Grace"}, "template_id": "search_email#1", "id": "s0086", "split": "test"}
+{"query": "did Dev ever reply to me?", "gold_skill": "search_email", "gold_args": {"query": "Dev"}, "template_id": "search_email#1", "id": "s0087", "split": "test"}
+{"query": "did Marcus ever reply to me?", "gold_skill": "search_email", "gold_args": {"query": "Marcus"}, "template_id": "search_email#1", "id": "s0088", "split": "test"}
+{"query": "text Grace that I'm on my way", "gold_skill": "send_text_message", "gold_args": {"to": "Grace", "body": "I'm on my way"}, "template_id": "send_text_message#0", "id": "s0089", "split": "test"}
+{"query": "text Elena that I'm on my way", "gold_skill": "send_text_message", "gold_args": {"to": "Elena", "body": "I'm on my way"}, "template_id": "send_text_message#0", "id": "s0090", "split": "test"}
+{"query": "text Marcus that I'm on my way", "gold_skill": "send_text_message", "gold_args": {"to": "Marcus", "body": "I'm on my way"}, "template_id": "send_text_message#0", "id": "s0091", "split": "test"}
+{"query": "text Hannah that I'm on my way", "gold_skill": "send_text_message", "gold_args": {"to": "Hannah", "body": "I'm on my way"}, "template_id": "send_text_message#0", "id": "s0092", "split": "test"}
+{"query": "tell Grace I'll call them back, by text", "gold_skill": "send_text_message", "gold_args": {"to": "Grace", "body": "I'll call them back"}, "template_id": "send_text_message#1", "id": "s0093", "split": "test"}
+{"query": "tell Dev I'll call them back, by text", "gold_skill": "send_text_message", "gold_args": {"to": "Dev", "body": "I'll call them back"}, "template_id": "send_text_message#1", "id": "s0094", "split": "test"}
+{"query": "tell Hannah I'll call them back, by text", "gold_skill": "send_text_message", "gold_args": {"to": "Hannah", "body": "I'll call them back"}, "template_id": "send_text_message#1", "id": "s0095", "split": "test"}
+{"query": "call Dev", "gold_skill": "call_contact", "gold_args": {"to": "Dev"}, "template_id": "call_contact#0", "id": "s0096", "split": "dev"}
+{"query": "call Grace", "gold_skill": "call_contact", "gold_args": {"to": "Grace"}, "template_id": "call_contact#0", "id": "s0097", "split": "dev"}
+{"query": "call Priya", "gold_skill": "call_contact", "gold_args": {"to": "Priya"}, "template_id": "call_contact#0", "id": "s0098", "split": "dev"}
+{"query": "ring Hannah for me", "gold_skill": "call_contact", "gold_args": {"to": "Hannah"}, "template_id": "call_contact#1", "id": "s0099", "split": "test"}
+{"query": "ring Elena for me", "gold_skill": "call_contact", "gold_args": {"to": "Elena"}, "template_id": "call_contact#1", "id": "s0100", "split": "test"}
+{"query": "ring Marcus for me", "gold_skill": "call_contact", "gold_args": {"to": "Marcus"}, "template_id": "call_contact#1", "id": "s0101", "split": "test"}
+{"query": "how do I get to downtown", "gold_skill": "get_directions", "gold_args": {"destination": "downtown"}, "template_id": "get_directions#0", "id": "s0102", "split": "test"}
+{"query": "how do I get to the train station", "gold_skill": "get_directions", "gold_args": {"destination": "the train station"}, "template_id": "get_directions#0", "id": "s0103", "split": "test"}
+{"query": "how do I get to the airport", "gold_skill": "get_directions", "gold_args": {"destination": "the airport"}, "template_id": "get_directions#0", "id": "s0104", "split": "test"}
+{"query": "walking route to the nearest pharmacy", "gold_skill": "get_directions", "gold_args": {"destination": "the nearest pharmacy", "mode": "walking"}, "template_id": "get_directions#1", "id": "s0105", "split": "dev"}
+{"query": "walking route to the train station", "gold_skill": "get_directions", "gold_args": {"destination": "the train station", "mode": "walking"}, "template_id": "get_directions#1", "id": "s0106", "split": "dev"}
+{"query": "fastest way to downtown by train", "gold_skill": "get_directions", "gold_args": {"destination": "downtown", "mode": "transit"}, "template_id": "get_directions#2", "id": "s0107", "split": "test"}
+{"query": "fastest way to the train station by train", "gold_skill": "get_directions", "gold_args": {"destination": "the train station", "mode": "transit"}, "template_id": "get_directions#2", "id": "s0108", "split": "test"}
+{"query": "fastest way to the airport by train", "gold_skill": "get_directions", "gold_args": {"destination": "the airport", "mode": "transit"}, "template_id": "get_directions#2", "id": "s0109", "split": "test"}
+{"query": "fastest way to Central Park by train", "gold_skill": "get_directions", "gold_args": {"destination": "Central Park", "mode": "transit"}, "template_id": "get_directions#2", "id": "s0110", "split": "test"}
+{"query": "how long will it take me to reach Central Park with traffic", "gold_skill": "get_travel_time", "gold_args": {"destination": "Central Park"}, "template_id": "get_travel_time#0", "id": "s0111", "split": "dev"}
+{"query": "how long will it take me to reach the airport with traffic", "gold_skill": "get_travel_time", "gold_args": {"destination": "the airport"}, "template_id": "get_travel_time#0", "id": "s0112", "split": "dev"}
+{"query": "how long will it take me to reach the train station with traffic", "gold_skill": "get_travel_time", "gold_args": {"destination": "the train station"}, "template_id": "get_travel_time#0", "id": "s0113", "split": "dev"}
+{"query": "ETA to Central Park?", "gold_skill": "get_travel_time", "gold_args": {"destination": "Central Park"}, "template_id": "get_travel_time#1", "id": "s0114", "split": "test"}
+{"query": "ETA to the train station?", "gold_skill": "get_travel_time", "gold_args": {"destination": "the train station"}, "template_id": "get_travel_time#1", "id": "s0115", "split": "test"}
+{"query": "ETA to the nearest pharmacy?", "gold_skill": "get_travel_time", "gold_args": {"destination": "the nearest pharmacy"}, "template_id": "get_travel_time#1", "id": "s0116", "split": "test"}
+{"query": "good mexican places near me", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "mexican"}, "template_id": "find_restaurants#0", "id": "s0117", "split": "test"}
+{"query": "good italian places near me", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "italian"}, "template_id": "find_restaurants#0", "id": "s0118", "split": "test"}
+{"query": "good thai places near me", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "thai"}, "template_id": "find_restaurants#0", "id": "s0119", "split": "test"}
+{"query": "good ramen places near me", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "ramen"}, "template_id": "find_restaurants#0", "id": "s0120", "split": "test"}
+{"query": "where can I get italian food in Austin", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "italian", "city": "Austin"}, "template_id": "find_restaurants#1", "id": "s0121", "split": "test"}
+{"query": "where can I get mexican food in Austin", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "mexican", "city": "Austin"}, "template_id": "find_restaurants#1", "id": "s0122", "split": "test"}
+{"query": "where can I get ramen food in Paris", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "ramen", "city": "Paris"}, "template_id": "find_restaurants#1", "id": "s0123", "split": "test"}
+{"query": "I'm starving and want thai", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "thai"}, "template_id": "find_restaurants#2", "id": "s0124", "split": "dev"}
+{"query": "I'm starving and want italian", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "italian"}, "template_id": "find_restaurants#2", "id": "s0125", "split": "dev"}
+{"query": "I'm starving and want mexican", "gold_skill": "find_restaurants", "gold_args": {"cuisine": "mexican"}, "template_id": "find_restaurants#2", "id": "s0126", "split": "dev"}
+{"query": "book a table for 4 at a italian place at noon", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "italian", "party_size": 4, "time": "noon"}, "template_id": "book_restaurant_table#0", "id": "s0127", "split": "test"}
+{"query": "book a table for 4 at a ramen place at 8:15pm", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "ramen", "party_size": 4, "time": "8:15pm"}, "template_id": "book_restaurant_table#0", "id": "s0128", "split": "test"}
+{"query": "book a table for 4 at a thai place at 9pm", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "thai", "party_size": 4, "time": "9pm"}, "template_id": "book_restaurant_table#0", "id": "s0129", "split": "test"}
+{"query": "book a table for 4 at a ramen place at noon", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "ramen", "party_size": 4, "time": "noon"}, "template_id": "book_restaurant_table#0", "id": "s0130", "split": "test"}
+{"query": "get me a reservation for two, ramen, 8:15pm", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "ramen", "party_size": 2, "time": "8:15pm"}, "template_id": "book_restaurant_table#1", "id": "s0131", "split": "test"}
+{"query": "get me a reservation for two, vegan, noon", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "vegan", "party_size": 2, "time": "noon"}, "template_id": "book_restaurant_table#1", "id": "s0132", "split": "test"}
+{"query": "get me a reservation for two, thai, 9pm", "gold_skill": "book_restaurant_table", "gold_args": {"restaurant": "thai", "party_size": 2, "time": "9pm"}, "template_id": "book_restaurant_table#1", "id": "s0133", "split": "test"}
+{"query": "find noise cancelling headphones under $200", "gold_skill": "search_products", "gold_args": {"query": "noise cancelling headphones", "max_price": 200.0}, "template_id": "search_products#0", "id": "s0134", "split": "dev"}
+{"query": "find a coffee grinder under $300", "gold_skill": "search_products", "gold_args": {"query": "a coffee grinder", "max_price": 300.0}, "template_id": "search_products#0", "id": "s0135", "split": "dev"}
+{"query": "find a coffee grinder under $50", "gold_skill": "search_products", "gold_args": {"query": "a coffee grinder", "max_price": 50.0}, "template_id": "search_products#0", "id": "s0136", "split": "dev"}
+{"query": "find a standing desk under $300", "gold_skill": "search_products", "gold_args": {"query": "a standing desk", "max_price": 300.0}, "template_id": "search_products#0", "id": "s0137", "split": "dev"}
+{"query": "I need to buy a coffee grinder", "gold_skill": "search_products", "gold_args": {"query": "a coffee grinder"}, "template_id": "search_products#1", "id": "s0138", "split": "test"}
+{"query": "I need to buy running shoes", "gold_skill": "search_products", "gold_args": {"query": "running shoes"}, "template_id": "search_products#1", "id": "s0139", "split": "test"}
+{"query": "I need to buy a standing desk", "gold_skill": "search_products", "gold_args": {"query": "a standing desk"}, "template_id": "search_products#1", "id": "s0140", "split": "test"}
+{"query": "I need to buy a yoga mat", "gold_skill": "search_products", "gold_args": {"query": "a yoga mat"}, "template_id": "search_products#1", "id": "s0141", "split": "test"}
+{"query": "cheapest noise cancelling headphones you can find", "gold_skill": "search_products", "gold_args": {"query": "noise cancelling headphones"}, "template_id": "search_products#2", "id": "s0142", "split": "test"}
+{"query": "cheapest a standing desk you can find", "gold_skill": "search_products", "gold_args": {"query": "a standing desk"}, "template_id": "search_products#2", "id": "s0143", "split": "test"}
+{"query": "cheapest a coffee grinder you can find", "gold_skill": "search_products", "gold_args": {"query": "a coffee grinder"}, "template_id": "search_products#2", "id": "s0144", "split": "test"}
+{"query": "where is my package 1Z999AA10123456784", "gold_skill": "track_package", "gold_args": {"tracking_number": "1Z999AA10123456784"}, "template_id": "track_package#0", "id": "s0145", "split": "test"}
+{"query": "where is my package 9400111899223456789012", "gold_skill": "track_package", "gold_args": {"tracking_number": "9400111899223456789012"}, "template_id": "track_package#0", "id": "s0146", "split": "test"}
+{"query": "when will 1Z999AA10123456784 arrive", "gold_skill": "track_package", "gold_args": {"tracking_number": "1Z999AA10123456784"}, "template_id": "track_package#1", "id": "s0147", "split": "test"}
+{"query": "when will 9400111899223456789012 arrive", "gold_skill": "track_package", "gold_args": {"tracking_number": "9400111899223456789012"}, "template_id": "track_package#1", "id": "s0148", "split": "test"}
+{"query": "which store has the best price on a coffee grinder", "gold_skill": "compare_prices", "gold_args": {"query": "a coffee grinder"}, "template_id": "compare_prices#0", "id": "s0149", "split": "test"}
+{"query": "which store has the best price on a standing desk", "gold_skill": "compare_prices", "gold_args": {"query": "a standing desk"}, "template_id": "compare_prices#0", "id": "s0150", "split": "test"}
+{"query": "which store has the best price on a yoga mat", "gold_skill": "compare_prices", "gold_args": {"query": "a yoga mat"}, "template_id": "compare_prices#0", "id": "s0151", "split": "test"}
+{"query": "compare prices for a standing desk", "gold_skill": "compare_prices", "gold_args": {"query": "a standing desk"}, "template_id": "compare_prices#1", "id": "s0152", "split": "dev"}
+{"query": "play Levitating", "gold_skill": "play_song", "gold_args": {"song": "Levitating"}, "template_id": "play_song#0", "id": "s0153", "split": "test"}
+{"query": "play Clair de Lune", "gold_skill": "play_song", "gold_args": {"song": "Clair de Lune"}, "template_id": "play_song#0", "id": "s0154", "split": "test"}
+{"query": "play Hey Jude", "gold_skill": "play_song", "gold_args": {"song": "Hey Jude"}, "template_id": "play_song#0", "id": "s0155", "split": "test"}
+{"query": "put on Clair de Lune", "gold_skill": "play_song", "gold_args": {"song": "Clair de Lune"}, "template_id": "play_song#1", "id": "s0156", "split": "test"}
+{"query": "put on Hey Jude", "gold_skill": "play_song", "gold_args": {"song": "Hey Jude"}, "template_id": "play_song#1", "id": "s0157", "split": "test"}
+{"query": "put on Bohemian Rhapsody", "gold_skill": "play_song", "gold_args": {"song": "Bohemian Rhapsody"}, "template_id": "play_song#1", "id": "s0158", "split": "test"}
+{"query": "play some Coldplay", "gold_skill": "play_artist", "gold_args": {"artist": "Coldplay"}, "template_id": "play_artist#0", "id": "s0159", "split": "dev"}
+{"query": "play some Miles Davis", "gold_skill": "play_artist", "gold_args": {"artist": "Miles Davis"}, "template_id": "play_artist#0", "id": "s0160", "split": "dev"}
+{"query": "play some Daft Punk", "gold_skill": "play_artist", "gold_args": {"artist": "Daft Punk"}, "template_id": "play_artist#0", "id": "s0161", "split": "dev"}
+{"query": "I want to listen to Adele", "gold_skill": "play_artist", "gold_args": {"artist": "Adele"}, "template_id": "play_artist#1", "id": "s0162", "split": "test"}
+{"query": "I want to listen to Miles Davis", "gold_skill": "play_artist", "gold_args": {"artist": "Miles Davis"}, "template_id": "play_artist#1", "id": "s0163", "split": "test"}
+{"query": "I want to listen to Coldplay", "gold_skill": "play_artist", "gold_args": {"artist": "Coldplay"}, "template_id": "play_artist#1", "id": "s0164", "split": "test"}
+{"query": "what song is this", "gold_skill": "identify_song", "gold_args": {}, "template_id": "identify_song#0", "id": "s0165", "split": "test"}
+{"query": "who sings this track that's playing", "gold_skill": "identify_song", "gold_args": {}, "template_id": "identify_song#1", "id": "s0166", "split": "dev"}
+{"query": "how is NVDA doing today", "gold_skill": "get_stock_quote", "gold_args": {"ticker": "NVDA"}, "template_id": "get_stock_quote#0", "id": "s0167", "split": "dev"}
+{"query": "how is GOOGL doing today", "gold_skill": "get_stock_quote", "gold_args": {"ticker": "GOOGL"}, "template_id": "get_stock_quote#0", "id": "s0168", "split": "dev"}
+{"query": "TSLA share price", "gold_skill": "get_stock_quote", "gold_args": {"ticker": "TSLA"}, "template_id": "get_stock_quote#1", "id": "s0169", "split": "test"}
+{"query": "AAPL share price", "gold_skill": "get_stock_quote", "gold_args": {"ticker": "AAPL"}, "template_id": "get_stock_quote#1", "id": "s0170", "split": "test"}
+{"query": "MSFT share price", "gold_skill": "get_stock_quote", "gold_args": {"ticker": "MSFT"}, "template_id": "get_stock_quote#1", "id": "s0171", "split": "test"}
+{"query": "convert 20 USD to INR", "gold_skill": "convert_currency", "gold_args": {"amount": 20.0, "from_currency": "USD", "to_currency": "INR"}, "template_id": "convert_currency#0", "id": "s0172", "split": "test"}
+{"query": "convert 20 USD to EUR", "gold_skill": "convert_currency", "gold_args": {"amount": 20.0, "from_currency": "USD", "to_currency": "EUR"}, "template_id": "convert_currency#0", "id": "s0173", "split": "test"}
+{"query": "convert 75 GBP to USD", "gold_skill": "convert_currency", "gold_args": {"amount": 75.0, "from_currency": "GBP", "to_currency": "USD"}, "template_id": "convert_currency#0", "id": "s0174", "split": "test"}
+{"query": "convert 150 EUR to JPY", "gold_skill": "convert_currency", "gold_args": {"amount": 150.0, "from_currency": "EUR", "to_currency": "JPY"}, "template_id": "convert_currency#0", "id": "s0175", "split": "test"}
+{"query": "how much is 20 GBP in USD", "gold_skill": "convert_currency", "gold_args": {"amount": 20.0, "from_currency": "GBP", "to_currency": "USD"}, "template_id": "convert_currency#1", "id": "s0176", "split": "test"}
+{"query": "how much is 20 USD in EUR", "gold_skill": "convert_currency", "gold_args": {"amount": 20.0, "from_currency": "USD", "to_currency": "EUR"}, "template_id": "convert_currency#1", "id": "s0177", "split": "test"}
+{"query": "how much is 150 GBP in USD", "gold_skill": "convert_currency", "gold_args": {"amount": 150.0, "from_currency": "GBP", "to_currency": "USD"}, "template_id": "convert_currency#1", "id": "s0178", "split": "test"}
+{"query": "split $20 between 3 people", "gold_skill": "split_bill", "gold_args": {"amount": 20.0, "people": 3}, "template_id": "split_bill#0", "id": "s0179", "split": "test"}
+{"query": "split $1000 between 3 people", "gold_skill": "split_bill", "gold_args": {"amount": 1000.0, "people": 3}, "template_id": "split_bill#0", "id": "s0180", "split": "test"}
+{"query": "split $150 between 3 people", "gold_skill": "split_bill", "gold_args": {"amount": 150.0, "people": 3}, "template_id": "split_bill#0", "id": "s0181", "split": "test"}
+{"query": "we owe $1000 total and there are 4 of us, what's each share", "gold_skill": "split_bill", "gold_args": {"amount": 1000.0, "people": 4}, "template_id": "split_bill#1", "id": "s0182", "split": "dev"}
+{"query": "we owe $150 total and there are 4 of us, what's each share", "gold_skill": "split_bill", "gold_args": {"amount": 150.0, "people": 4}, "template_id": "split_bill#1", "id": "s0183", "split": "dev"}
+{"query": "how do you say 'I am allergic to peanuts' in Hindi", "gold_skill": "translate_text", "gold_args": {"text": "I am allergic to peanuts", "target_language": "Hindi"}, "template_id": "translate_text#0", "id": "s0184", "split": "dev"}
+{"query": "how do you say 'where is the train station' in Spanish", "gold_skill": "translate_text", "gold_args": {"text": "where is the train station", "target_language": "Spanish"}, "template_id": "translate_text#0", "id": "s0185", "split": "dev"}
+{"query": "how do you say 'where is the train station' in French", "gold_skill": "translate_text", "gold_args": {"text": "where is the train station", "target_language": "French"}, "template_id": "translate_text#0", "id": "s0186", "split": "dev"}
+{"query": "how do you say 'thank you very much' in French", "gold_skill": "translate_text", "gold_args": {"text": "thank you very much", "target_language": "French"}, "template_id": "translate_text#0", "id": "s0187", "split": "dev"}
+{"query": "translate 'where is the train station' to German", "gold_skill": "translate_text", "gold_args": {"text": "where is the train station", "target_language": "German"}, "template_id": "translate_text#1", "id": "s0188", "split": "dev"}
+{"query": "translate 'where is the train station' to Spanish", "gold_skill": "translate_text", "gold_args": {"text": "where is the train station", "target_language": "Spanish"}, "template_id": "translate_text#1", "id": "s0189", "split": "dev"}
+{"query": "translate 'thank you very much' to Hindi", "gold_skill": "translate_text", "gold_args": {"text": "thank you very much", "target_language": "Hindi"}, "template_id": "translate_text#1", "id": "s0190", "split": "dev"}
+{"query": "translate 'where is the train station' to Hindi", "gold_skill": "translate_text", "gold_args": {"text": "where is the train station", "target_language": "Hindi"}, "template_id": "translate_text#1", "id": "s0191", "split": "dev"}
+{"query": "what does serendipity mean", "gold_skill": "define_word", "gold_args": {"word": "serendipity"}, "template_id": "define_word#0", "id": "s0192", "split": "test"}
+{"query": "what does ephemeral mean", "gold_skill": "define_word", "gold_args": {"word": "ephemeral"}, "template_id": "define_word#0", "id": "s0193", "split": "test"}
+{"query": "what does quixotic mean", "gold_skill": "define_word", "gold_args": {"word": "quixotic"}, "template_id": "define_word#0", "id": "s0194", "split": "test"}
+{"query": "define ephemeral", "gold_skill": "define_word", "gold_args": {"word": "ephemeral"}, "template_id": "define_word#1", "id": "s0195", "split": "test"}
+{"query": "define quixotic", "gold_skill": "define_word", "gold_args": {"word": "quixotic"}, "template_id": "define_word#1", "id": "s0196", "split": "test"}
+{"query": "define serendipity", "gold_skill": "define_word", "gold_args": {"word": "serendipity"}, "template_id": "define_word#1", "id": "s0197", "split": "test"}
+{"query": "set the heat to 65", "gold_skill": "set_thermostat", "gold_args": {"temperature": 65.0}, "template_id": "set_thermostat#0", "id": "s0198", "split": "test"}
+{"query": "set the heat to 68", "gold_skill": "set_thermostat", "gold_args": {"temperature": 68.0}, "template_id": "set_thermostat#0", "id": "s0199", "split": "test"}
+{"query": "set the heat to 72", "gold_skill": "set_thermostat", "gold_args": {"temperature": 72.0}, "template_id": "set_thermostat#0", "id": "s0200", "split": "test"}
+{"query": "it's freezing, bump it up to 70 degrees", "gold_skill": "set_thermostat", "gold_args": {"temperature": 70.0}, "template_id": "set_thermostat#1", "id": "s0201", "split": "dev"}
+{"query": "it's freezing, bump it up to 72 degrees", "gold_skill": "set_thermostat", "gold_args": {"temperature": 72.0}, "template_id": "set_thermostat#1", "id": "s0202", "split": "dev"}
+{"query": "it's freezing, bump it up to 68 degrees", "gold_skill": "set_thermostat", "gold_args": {"temperature": 68.0}, "template_id": "set_thermostat#1", "id": "s0203", "split": "dev"}
+{"query": "turn off the office lights", "gold_skill": "control_lights", "gold_args": {"room": "office", "state": "off"}, "template_id": "control_lights#0", "id": "s0204", "split": "dev"}
+{"query": "turn off the bedroom lights", "gold_skill": "control_lights", "gold_args": {"room": "bedroom", "state": "off"}, "template_id": "control_lights#0", "id": "s0205", "split": "dev"}
+{"query": "turn off the living room lights", "gold_skill": "control_lights", "gold_args": {"room": "living room", "state": "off"}, "template_id": "control_lights#0", "id": "s0206", "split": "dev"}
+{"query": "lights on in the bedroom", "gold_skill": "control_lights", "gold_args": {"room": "bedroom", "state": "on"}, "template_id": "control_lights#1", "id": "s0207", "split": "test"}
+{"query": "lights on in the living room", "gold_skill": "control_lights", "gold_args": {"room": "living room", "state": "on"}, "template_id": "control_lights#1", "id": "s0208", "split": "test"}
+{"query": "lights on in the office", "gold_skill": "control_lights", "gold_args": {"room": "office", "state": "on"}, "template_id": "control_lights#1", "id": "s0209", "split": "test"}
+{"query": "it's too dark in the living room", "gold_skill": "control_lights", "gold_args": {"room": "living room", "state": "on"}, "template_id": "control_lights#2", "id": "s0210", "split": "dev"}
+{"query": "it's too dark in the office", "gold_skill": "control_lights", "gold_args": {"room": "office", "state": "on"}, "template_id": "control_lights#2", "id": "s0211", "split": "dev"}
+{"query": "lock the front door", "gold_skill": "lock_door", "gold_args": {}, "template_id": "lock_door#0", "id": "s0212", "split": "test"}
+{"query": "did I leave the house unlocked? lock it", "gold_skill": "lock_door", "gold_args": {}, "template_id": "lock_door#1", "id": "s0213", "split": "test"}
+{"query": "is B6 615 on time", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "B6 615"}, "template_id": "check_flight_status#0", "id": "s0214", "split": "test"}
+{"query": "is AA 77 on time", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "AA 77"}, "template_id": "check_flight_status#0", "id": "s0215", "split": "test"}
+{"query": "is UA 248 on time", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "UA 248"}, "template_id": "check_flight_status#0", "id": "s0216", "split": "test"}
+{"query": "has B6 615 landed yet", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "B6 615"}, "template_id": "check_flight_status#1", "id": "s0217", "split": "dev"}
+{"query": "has AA 77 landed yet", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "AA 77"}, "template_id": "check_flight_status#1", "id": "s0218", "split": "dev"}
+{"query": "has DL 1092 landed yet", "gold_skill": "check_flight_status", "gold_args": {"flight_number": "DL 1092"}, "template_id": "check_flight_status#1", "id": "s0219", "split": "dev"}
+{"query": "find me a hotel in Boston for 5 nights", "gold_skill": "search_hotels", "gold_args": {"city": "Boston", "nights": 5}, "template_id": "search_hotels#0", "id": "s0220", "split": "dev"}
+{"query": "find me a hotel in London for 5 nights", "gold_skill": "search_hotels", "gold_args": {"city": "London", "nights": 5}, "template_id": "search_hotels#0", "id": "s0221", "split": "dev"}
+{"query": "find me a hotel in Boston for 3 nights", "gold_skill": "search_hotels", "gold_args": {"city": "Boston", "nights": 3}, "template_id": "search_hotels#0", "id": "s0222", "split": "dev"}
+{"query": "find me a hotel in Paris for 7 nights", "gold_skill": "search_hotels", "gold_args": {"city": "Paris", "nights": 7}, "template_id": "search_hotels#0", "id": "s0223", "split": "dev"}
+{"query": "somewhere to stay in Miami", "gold_skill": "search_hotels", "gold_args": {"city": "Miami"}, "template_id": "search_hotels#1", "id": "s0224", "split": "test"}
+{"query": "somewhere to stay in Boston", "gold_skill": "search_hotels", "gold_args": {"city": "Boston"}, "template_id": "search_hotels#1", "id": "s0225", "split": "test"}
+{"query": "somewhere to stay in Seattle", "gold_skill": "search_hotels", "gold_args": {"city": "Seattle"}, "template_id": "search_hotels#1", "id": "s0226", "split": "test"}
+{"query": "plan a 7 day trip to Mumbai", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Mumbai", "days": 7}, "template_id": "plan_trip_itinerary#0", "id": "s0227", "split": "test"}
+{"query": "plan a 5 day trip to Austin", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Austin", "days": 5}, "template_id": "plan_trip_itinerary#0", "id": "s0228", "split": "test"}
+{"query": "plan a 5 day trip to Seattle", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Seattle", "days": 5}, "template_id": "plan_trip_itinerary#0", "id": "s0229", "split": "test"}
+{"query": "plan a 5 day trip to Tokyo", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Tokyo", "days": 5}, "template_id": "plan_trip_itinerary#0", "id": "s0230", "split": "test"}
+{"query": "what should I do with 5 days in Mumbai", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Mumbai", "days": 5}, "template_id": "plan_trip_itinerary#1", "id": "s0231", "split": "dev"}
+{"query": "what should I do with 7 days in Tokyo", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Tokyo", "days": 7}, "template_id": "plan_trip_itinerary#1", "id": "s0232", "split": "dev"}
+{"query": "what should I do with 3 days in Seattle", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Seattle", "days": 3}, "template_id": "plan_trip_itinerary#1", "id": "s0233", "split": "dev"}
+{"query": "what should I do with 3 days in Austin", "gold_skill": "plan_trip_itinerary", "gold_args": {"city": "Austin", "days": 3}, "template_id": "plan_trip_itinerary#1", "id": "s0234", "split": "dev"}
+{"query": "make a note: pick up dry cleaning", "gold_skill": "create_note", "gold_args": {"text": "pick up dry cleaning"}, "template_id": "create_note#0", "id": "s0235", "split": "test"}
+{"query": "make a note: call the dentist", "gold_skill": "create_note", "gold_args": {"text": "call the dentist"}, "template_id": "create_note#0", "id": "s0236", "split": "test"}
+{"query": "make a note: buy milk and eggs", "gold_skill": "create_note", "gold_args": {"text": "buy milk and eggs"}, "template_id": "create_note#0", "id": "s0237", "split": "test"}
+{"query": "jot down buy milk and eggs", "gold_skill": "create_note", "gold_args": {"text": "buy milk and eggs"}, "template_id": "create_note#1", "id": "s0238", "split": "dev"}
+{"query": "jot down pick up dry cleaning", "gold_skill": "create_note", "gold_args": {"text": "pick up dry cleaning"}, "template_id": "create_note#1", "id": "s0239", "split": "dev"}
+{"query": "jot down renew passport", "gold_skill": "create_note", "gold_args": {"text": "renew passport"}, "template_id": "create_note#1", "id": "s0240", "split": "dev"}
+{"query": "add renew passport to my to-do list", "gold_skill": "add_todo", "gold_args": {"item": "renew passport"}, "template_id": "add_todo#0", "id": "s0241", "split": "test"}
+{"query": "add call the dentist to my to-do list", "gold_skill": "add_todo", "gold_args": {"item": "call the dentist"}, "template_id": "add_todo#0", "id": "s0242", "split": "test"}
+{"query": "add buy milk and eggs to my to-do list", "gold_skill": "add_todo", "gold_args": {"item": "buy milk and eggs"}, "template_id": "add_todo#0", "id": "s0243", "split": "test"}
+{"query": "put call the dentist on my tasks", "gold_skill": "add_todo", "gold_args": {"item": "call the dentist"}, "template_id": "add_todo#1", "id": "s0244", "split": "dev"}
+{"query": "put buy milk and eggs on my tasks", "gold_skill": "add_todo", "gold_args": {"item": "buy milk and eggs"}, "template_id": "add_todo#1", "id": "s0245", "split": "dev"}
+{"query": "open my resume draft", "gold_skill": "search_documents", "gold_args": {"query": "resume draft"}, "template_id": "search_documents#0", "id": "s0246", "split": "dev"}
+{"query": "open my Q3 roadmap", "gold_skill": "search_documents", "gold_args": {"query": "Q3 roadmap"}, "template_id": "search_documents#0", "id": "s0247", "split": "dev"}
+{"query": "find the doc called team offsite plan", "gold_skill": "search_documents", "gold_args": {"query": "team offsite plan"}, "template_id": "search_documents#1", "id": "s0248", "split": "test"}
+{"query": "find the doc called trip itinerary", "gold_skill": "search_documents", "gold_args": {"query": "trip itinerary"}, "template_id": "search_documents#1", "id": "s0249", "split": "test"}
+{"query": "give me the tl;dr of the trip itinerary", "gold_skill": "summarize_document", "gold_args": {"query": "trip itinerary"}, "template_id": "summarize_document#0", "id": "s0250", "split": "dev"}
+{"query": "give me the tl;dr of the Q3 roadmap", "gold_skill": "summarize_document", "gold_args": {"query": "Q3 roadmap"}, "template_id": "summarize_document#0", "id": "s0251", "split": "dev"}
+{"query": "summarize my trip itinerary", "gold_skill": "summarize_document", "gold_args": {"query": "trip itinerary"}, "template_id": "summarize_document#1", "id": "s0252", "split": "test"}
+{"query": "summarize my Q3 roadmap", "gold_skill": "summarize_document", "gold_args": {"query": "Q3 roadmap"}, "template_id": "summarize_document#1", "id": "s0253", "split": "test"}
+{"query": "summarize my team offsite plan", "gold_skill": "summarize_document", "gold_args": {"query": "team offsite plan"}, "template_id": "summarize_document#1", "id": "s0254", "split": "test"}
+{"query": "what's happening with the NBA playoffs", "gold_skill": "get_news", "gold_args": {"topic": "the NBA playoffs"}, "template_id": "get_news#0", "id": "s0255", "split": "test"}
+{"query": "what's happening with AI chips", "gold_skill": "get_news", "gold_args": {"topic": "AI chips"}, "template_id": "get_news#0", "id": "s0256", "split": "test"}
+{"query": "what's happening with electric cars", "gold_skill": "get_news", "gold_args": {"topic": "electric cars"}, "template_id": "get_news#0", "id": "s0257", "split": "test"}
+{"query": "what's happening with climate tech", "gold_skill": "get_news", "gold_args": {"topic": "climate tech"}, "template_id": "get_news#0", "id": "s0258", "split": "test"}
+{"query": "latest headlines on AI chips", "gold_skill": "get_news", "gold_args": {"topic": "AI chips"}, "template_id": "get_news#1", "id": "s0259", "split": "test"}
+{"query": "latest headlines on climate tech", "gold_skill": "get_news", "gold_args": {"topic": "climate tech"}, "template_id": "get_news#1", "id": "s0260", "split": "test"}
+{"query": "latest headlines on the NBA playoffs", "gold_skill": "get_news", "gold_args": {"topic": "the NBA playoffs"}, "template_id": "get_news#1", "id": "s0261", "split": "test"}
+{"query": "how do I make butter chicken", "gold_skill": "find_recipe", "gold_args": {"dish": "butter chicken"}, "template_id": "find_recipe#0", "id": "s0262", "split": "test"}
+{"query": "how do I make pad thai", "gold_skill": "find_recipe", "gold_args": {"dish": "pad thai"}, "template_id": "find_recipe#0", "id": "s0263", "split": "test"}
+{"query": "recipe for shakshuka", "gold_skill": "find_recipe", "gold_args": {"dish": "shakshuka"}, "template_id": "find_recipe#1", "id": "s0264", "split": "test"}
+{"query": "recipe for pad thai", "gold_skill": "find_recipe", "gold_args": {"dish": "pad thai"}, "template_id": "find_recipe#1", "id": "s0265", "split": "test"}
+{"query": "recipe for butter chicken", "gold_skill": "find_recipe", "gold_args": {"dish": "butter chicken"}, "template_id": "find_recipe#1", "id": "s0266", "split": "test"}
+{"query": "open Spotify", "gold_skill": "open_app", "gold_args": {"app": "Spotify"}, "template_id": "open_app#0", "id": "s0267", "split": "test"}
+{"query": "open Gmail", "gold_skill": "open_app", "gold_args": {"app": "Gmail"}, "template_id": "open_app#0", "id": "s0268", "split": "test"}
+{"query": "open Maps", "gold_skill": "open_app", "gold_args": {"app": "Maps"}, "template_id": "open_app#0", "id": "s0269", "split": "test"}
+{"query": "launch Maps", "gold_skill": "open_app", "gold_args": {"app": "Maps"}, "template_id": "open_app#1", "id": "s0270", "split": "test"}
+{"query": "launch Spotify", "gold_skill": "open_app", "gold_args": {"app": "Spotify"}, "template_id": "open_app#1", "id": "s0271", "split": "test"}
+{"query": "take a screenshot", "gold_skill": "take_screenshot", "gold_args": {}, "template_id": "take_screenshot#0", "id": "s0272", "split": "test"}
+{"query": "grab what's on my screen", "gold_skill": "take_screenshot", "gold_args": {}, "template_id": "take_screenshot#1", "id": "s0273", "split": "dev"}
+{"query": "what's the capital of Australia", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0274", "split": "dev"}
+{"query": "write me a haiku about autumn", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0275", "split": "test"}
+{"query": "explain recursion like I'm five", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0276", "split": "test"}
+{"query": "who wrote Pride and Prejudice", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0277", "split": "dev"}
+{"query": "tell me a joke", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0278", "split": "test"}
+{"query": "what's 17 times 23", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0279", "split": "test"}
+{"query": "how are you today", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0280", "split": "dev"}
+{"query": "give me tips for a job interview", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0281", "split": "test"}
+{"query": "what is the difference between a virus and bacteria", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0282", "split": "test"}
+{"query": "brainstorm names for a pet hamster", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0283", "split": "dev"}
+{"query": "why is the sky blue", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0284", "split": "test"}
+{"query": "summarize the plot of Hamlet", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0285", "split": "test"}
+{"query": "help me write a toast for my sister's wedding", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0286", "split": "dev"}
+{"query": "what's a good name for a book club", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0287", "split": "test"}
+{"query": "how many planets are in the solar system", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0288", "split": "test"}
+{"query": "is a tomato a fruit", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0289", "split": "dev"}
+{"query": "thanks, that's all", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0290", "split": "test"}
+{"query": "what does a product manager do", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0291", "split": "test"}
+{"query": "write a limerick about coffee", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0292", "split": "dev"}
+{"query": "explain how vaccines train the immune system", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0293", "split": "test"}
+{"query": "what's the meaning of life", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0294", "split": "test"}
+{"query": "rewrite this sentence to sound more formal: gonna be late", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0295", "split": "dev"}
+{"query": "pros and cons of remote work", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0296", "split": "test"}
+{"query": "how does a transformer neural network work", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0297", "split": "test"}
+{"query": "recommend a good sci-fi novel", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0298", "split": "dev"}
+{"query": "what year did the Berlin Wall fall", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0299", "split": "test"}
+{"query": "convert this to passive voice: the dog chased the ball", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0300", "split": "test"}
+{"query": "give me a motivational quote", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0301", "split": "dev"}
+{"query": "what's the plural of cactus", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0302", "split": "test"}
+{"query": "how do airplanes stay in the air", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0303", "split": "test"}
+{"query": "what causes thunderstorms", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0304", "split": "dev"}
+{"query": "what is a stock split", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0305", "split": "test"}
+{"query": "how does a thermostat work", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0306", "split": "test"}
+{"query": "why do flights get delayed so often", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0307", "split": "dev"}
+{"query": "what's the history of sushi", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0308", "split": "test"}
+{"query": "how do noise cancelling headphones work", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0309", "split": "test"}
+{"query": "is it better to text or call when breaking bad news", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0310", "split": "dev"}
+{"query": "what makes a good playlist for running", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0311", "split": "test"}
+{"query": "how do currency exchange rates get set", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0312", "split": "test"}
+{"query": "what is the etymology of the word alarm", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0313", "split": "dev"}
+{"query": "tips for packing light for a trip", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0314", "split": "test"}
+{"query": "how do smart locks work", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0315", "split": "test"}
+{"query": "how do I write a polite follow-up email", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0316", "split": "dev"}
+{"query": "what is a good morning routine", "gold_skill": null, "gold_args": {}, "template_id": "negative", "id": "s0317", "split": "test"}
