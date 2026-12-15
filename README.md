@@ -24,7 +24,7 @@ flowchart LR
 
 | Area | What's in the repo |
 |---|---|
-| **Skill catalog** | 42 core skills across 15 domains with JSON-schema parameters, plus 60 look-alike distractor skills (e.g. `get_weather_forecast` vs `get_weather_alerts` vs `get_uv_index`) |
+| **Skill catalog** | 42 core skills across 17 domains with JSON-schema parameters, plus 60 look-alike distractor skills (e.g. `get_weather_forecast` vs `get_weather_alerts` vs `get_uv_index`) |
 | **Eval dataset** | 318 single-turn requests (274 that need a skill, 44 that must *not* trigger one, including near-misses like "how does a smart lock work") and 35 multi-turn conversations where a later turn supplies a missing argument. Gold skill and gold arguments for every example; dev/test split by template so no phrasing leaks across splits |
 | **Retrieval** | BM25 in Python and in **C++** (identical rankings, loaded via `ctypes`), a character n-gram dense baseline, Gemini embeddings, and reciprocal-rank fusion |
 | **Skill metadata enrichment** | Gemini writes example requests, keywords and "not for" cases for each skill from its name and description only (never from the eval set), to close the gap between how skills are described and how people ask |
